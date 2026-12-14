@@ -1,0 +1,81 @@
+                                Figure 2: Logistic Regression - Lakeland Retention Model                               1
+                                                                                   17:31 Monday, December 14, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.LAKELAND   
+                                      Response Variable          Return          
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                    Response Profile            
+                                           Probability modeled is Return='1'    
+
+                                        Ordered Value  Return    Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  0                      34
+                                                    2  1                      66
+
+                                                Class Level Information       
+
+                                                              Design Variables
+                                          Class     Value                     
+                                          --------  --------  ----------------
+                                          Program   0                        1
+                                                    1                       -1
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC               130.207                    86.338
+                                  SC                132.812                    94.153
+                                  -2 Log L          128.207                    80.338
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio     47.8694         2      <.0001
+                                   Score                40.3936         2      <.0001
+                                   Wald                 24.4151         2      <.0001
+
+                                              Type 3 Analysis of Effects           
+
+                                    Effect          DF  Wald Chi-Square  Pr > ChiSq
+                                    --------  --------  ---------------  ----------
+                                    Program          1           7.6813      0.0056
+                                    GPA              1          14.2362      0.0002
+
+                                        Analysis of Maximum Likelihood Estimates                      
+
+                  Parameter                  DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                  ---------  --------  --------  --------  --------------  ---------------  ----------
+                  Intercept                   1   -6.1122          1.7512          12.1819      0.0005
+                  Program    0                1   -0.7804          0.2816           7.6813      0.0056
+                  GPA                         1    2.5388          0.6729          14.2362      0.0002
+
+                                                  Odds Ratio Estimates                   
+
+                                                               95% Wald Confidence Limits
+                               Effect          Point Estimate                            
+                               --------------  --------------  ------------  ------------
+                               Program 0 vs 1           0.210         0.070         0.633
+                               GPA                     12.664         3.387        47.351
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      88.3  Somers' D     0.768
+                             Percent Discordant      11.5  Gamma         0.770
+                             Percent Tied             0.2  Tau-a         0.348
+                             Pairs                   2244  c             0.884
+

@@ -1,0 +1,30 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data LAKELAND;
+5            input Student GPA Program Return;
+6            datalines;
+107        ;
+108        run;
+
+NOTE: The data set WORK.LAKELAND has 100 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+109
+110        *Problem 2;
+111
+112        Title 'Figure 2: Logistic Regression - Lakeland Retention Model';
+113        Proc logistic data=LAKELAND;
+114         class Program (ref='1');
+115         model Return (event='1') = Program GPA;
+116        run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+117        Quit;

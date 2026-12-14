@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_risk_heart_attack",
+  "source_file": "LogisticRegression_Assignment6_BankDirectDeposit_ &_StudentRetentionModel.sas",
+  "source_blob_sha": "95b5e71ddb85e1aa83bcb39341ade6039c6975af",
+  "source_commit": "89e92b20e8960873f00a155e03e63c33d5e1589c",
+  "notes": "Third PROC LOGISTIC block (class Age_Group/Gender, units Chol=10); the RISK dataset is not in the repo, so 60 simulated rows with the same variable names were supplied; PROC step unchanged."
+}

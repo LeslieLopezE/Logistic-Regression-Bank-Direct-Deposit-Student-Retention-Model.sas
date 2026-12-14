@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_lakeland_retention",
+  "source_file": "LogisticRegression_Assignment6_BankDirectDeposit_ &_StudentRetentionModel.sas",
+  "source_blob_sha": "95b5e71ddb85e1aa83bcb39341ade6039c6975af",
+  "source_commit": "89e92b20e8960873f00a155e03e63c33d5e1589c",
+  "notes": "Problem 2: logistic regression of Return on Program (class) and GPA; the 100 rows of File_Lakeland.xlsx inlined as datalines; script unchanged."
+}

@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-14T17:31:59.524161Z",
+  "_captured_run_id": "r_4875b84a99bf4859b53ea5bf6825923d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.RISK has 60 observations and 4 variables.",
+    "NOTE: PROCEDURE LOGISTIC used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

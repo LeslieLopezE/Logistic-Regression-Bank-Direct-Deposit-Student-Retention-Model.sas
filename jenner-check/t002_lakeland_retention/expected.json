@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-14T17:31:59.523865Z",
+  "_captured_run_id": "r_46ce36d7efc445caa1d5783bcd21985e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.LAKELAND has 100 observations and 4 variables.",
+    "NOTE: PROCEDURE LOGISTIC used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
