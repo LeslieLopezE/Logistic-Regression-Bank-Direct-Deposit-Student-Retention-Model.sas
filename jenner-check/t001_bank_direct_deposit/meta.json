@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_bank_direct_deposit",
+  "source_file": "LogisticRegression_Assignment6_BankDirectDeposit_ &_StudentRetentionModel.sas",
+  "source_blob_sha": "95b5e71ddb85e1aa83bcb39341ade6039c6975af",
+  "source_commit": "89e92b20e8960873f00a155e03e63c33d5e1589c",
+  "notes": "Problem 1: logistic regression of Direct on balance; the 50 rows of File_Bank.xlsx inlined as datalines; script unchanged."
+}

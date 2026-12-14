@@ -1,0 +1,64 @@
+                                 Figure 1: Logistic Regression - Direct Deposit Sign up                                1
+                                                                                   17:31 Monday, December 14, 2026
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.BANK       
+                                      Response Variable          Direct          
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        50
+                                         Number of Observations Used        50
+
+                                                    Response Profile            
+                                           Probability modeled is Direct='1'    
+
+                                        Ordered Value  Direct    Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  0                      35
+                                                    2  1                      15
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                63.086                    55.626
+                                  SC                 64.998                    59.450
+                                  -2 Log L           61.086                    51.626
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      9.4603         1      0.0021
+                                   Score                 9.3505         1      0.0022
+                                   Wald                  5.9823         1      0.0145
+
+                                        Analysis of Maximum Likelihood Estimates                 
+
+                       Parameter        DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                       ---------  --------  --------  --------------  ---------------  ----------
+                       Intercept         1   -2.6333          0.7985          10.8753      0.0010
+                       Balance           1    0.2202          0.0900           5.9823      0.0145
+
+                                                  Odds Ratio Estimates                
+
+                                                            95% Wald Confidence Limits
+                                  Effect    Point Estimate                            
+                                  --------  --------------  ------------  ------------
+                                  Balance            1.246         1.045         1.487
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      81.7  Somers' D     0.634
+                             Percent Discordant      18.3  Gamma         0.634
+                             Percent Tied             0.0  Tau-a         0.272
+                             Pairs                    525  c             0.817
+

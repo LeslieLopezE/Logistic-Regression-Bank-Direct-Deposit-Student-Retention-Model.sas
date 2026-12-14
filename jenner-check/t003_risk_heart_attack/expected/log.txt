@@ -1,0 +1,29 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data risk;
+5            length Gender $1 Age_Group $8 Heart_Attack $3;
+6            input Gender Age_Group Chol Heart_Attack;
+7            Age_Group = tranwrd(Age_Group, '_', ' ');
+8            datalines;
+69         ;
+70         run;
+
+NOTE: The data set WORK.RISK has 60 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+71
+72         title "Using a Combination of Categorical and Continuous Variables"; proc logistic data=risk;
+73         class Age_Group (ref='1:< 60')
+74         Gender (ref='F') / param=ref;
+75         model Heart_Attack (event='Yes') = Gender Age_Group Chol ;
+76         units Chol=10; run;
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
